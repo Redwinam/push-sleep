@@ -14,6 +14,8 @@ const CONFIG = {
     leave: "leave006",
     welcome: "wel006",
     read: "read006",
+    storageEnter: "storagein006",
+    storageExit: "storageout006",
   },
   actions: {
     sleep: "睡觉",
@@ -21,6 +23,8 @@ const CONFIG = {
     leave: "离家",
     welcome: "迎宾",
     read: "卧室浪漫阅读",
+    storageEnter: "来到杂物间",
+    storageExit: "离开杂物间",
   },
   heartbeatInterval: 50000, // 心跳间隔，建议小于60秒
 };
